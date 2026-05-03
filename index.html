@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Zuhrenur's Travel Planner</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer>
+      function goToDestination() {
+        const input = document.getElementById("destination").value.trim();
+        if (input) {
+          // Örn: doğru sayfaya yönlendirmek için
+          const destinations = {
+            "Paris": "page/paris.html",
+            "Istanbul": "page/istanbul.html",
+            "Viena": "page/viena.html",
+            "Roma": "page/roma.html",
+            "Pisa": "page/pisa.html",
+            "Venedik": "page/venedik.html"
+          };
+          
+          const url = destinations[input];
+          if (url) {
+            window.location.href = url;
+          } else {
+            alert("Destination not found.");
+          }
+        } else {
+          alert("Please enter a destination.");
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>TRAVEL PLANNER</h1>
+      </header>
+
+      <nav>
+        <ul class="css-menu">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./gallery.html">Gallery</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+          <li><a href="../tips.html">Tips</a></li>
+        </ul>
+      </nav>
+
+      <main>
+        <h2>Plan Your Next Trip</h2>
+        <p>Discover the history, cuisine, and must-see spots of your dream destination.</p>
+
+        <label for="destination">Enter a country or city:</label><br />
+        <input type="text" id="destination" placeholder="e.g. Paris, Vienna, Istanbul" />
+        <button onclick="goToDestination()">Explore</button>
+
+        <h3>Popular Destinations</h3>
+        <ul class="custom-list">
+          <!-- Linkleri tıklanabilir yaparak, Wikipedia sayfalarına yönlendirebiliriz -->
+          <li><a href="https://en.wikipedia.org/wiki/Paris" target="_blank">Paris</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Istanbul" target="_blank">Istanbul</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Vienna" target="_blank">Vienna</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Milan" target="_blank">Milan</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Venice" target="_blank">Venice</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Rome" target="_blank">Rome</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Pisa" target="_blank">Pisa</a></li>
+        </ul>
+      </main>
+
+      <aside>
+        <h2>Contact Info</h2>
+        <p>Email: zuhrenur@example.com</p>
+        <p>Follow us for tips and updates!</p>
+      </aside>
+    </div>
+  </body>
+</html>

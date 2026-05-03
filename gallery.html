@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Travel Gallery</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Travel Gallery</h1>
+      </header>
+
+      <nav>
+        <ul class="css-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="tips.html">Tips</a></li>
+        </ul>
+      </nav>
+
+      <main class="gallery">
+        <h2>Explore the Beauty of the World</h2>
+        <!-- Ana resmin boyutunu düzgün yapmak için stil ekledim -->
+        <img
+          src="images/milan.JPEG"
+          class="main-image"
+          id="mainImage"
+          alt="Main Travel Photo"
+          style="width: 100%; max-width: 800px; height: auto;">  <!-- Ana resim için boyutlandırma -->
+        
+
+        <div class="thumbnails">
+          <img
+          src="images/milan.JPEG"
+          class="main-image"
+          id="mainImage"
+          alt="Main Travel Photo"
+          onclick="document.getElementById('mainImage').src='images/milan.JPEG'"
+          style="width: 100px; margin-right: 10px; " > <!-- Ana resim için boyutlandırma -->
+        
+          <!-- Thumbnails için doğru uzantıyı kullandım ve boyutlandırmayı ekledim -->
+          <img
+            src="images/pisa.JPEG"
+            alt="pisa"
+            onclick="document.getElementById('mainImage').src='images/pisa.JPEG'"
+            style="width: 100px; margin-right: 10px;" > <!-- Küçük resimler için stil -->
+          
+          <img
+            src="images/venedik.JPEG"
+            alt="venedik"
+            onclick="document.getElementById('mainImage').src='images/venedik.JPEG'"
+            style="width: 100px; margin-right: 10px;" > <!-- Küçük resimler için stil --> 
+          
+          <img
+            src="images/viyana.JPEG"
+            alt="viyana"
+            onclick="document.getElementById('mainImage').src='images/viyana.JPEG'"
+            style="width: 100px;">  <!-- Küçük resimler için stil --> 
+          
+        </div>
+      </main>
+
+      <aside>
+        <h2>Tip</h2>
+        <p>Click on a thumbnail to view the full-size photo.</p>
+      </aside>
+    </div>
+  </body>
+</html>
